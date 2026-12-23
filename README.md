@@ -35,7 +35,7 @@ It is designed around the ASRock N100DC-ITX (Intel N100), for a small home serve
 
 ## Build it
 
-1. Read the [online build guide](https://arnvalen.github.io/triforium-nas/), also available as a [PDF](Manufacturing/Build_guide_Triforium_E7.pdf): materials, tests, settings and assembly in 18 illustrated steps.
+1. Read the [online build guide](https://arnvalen.ch/triforium-nas/), also available as a [PDF](Manufacturing/Build_guide_Triforium_E7.pdf): materials, tests, settings and assembly in 18 illustrated steps.
 2. Gather the fasteners and components in the [bill of materials](Manufacturing/BOM.csv), also as [XLSX](Manufacturing/BOM.xlsx).
 3. Make the two tests: [flexible hook](Manufacturing/STL/Test/Hook_test.stl) and [acrylic cut](Manufacturing/DXF/Acrylic_test.dxf).
 4. Print the [STL files](Manufacturing/STL), already oriented. Print I7 twice. For the front panel, open [I9_Front_panel.3mf](Manufacturing/STL/I9_Front_panel.3mf), which includes the gyroid settings.
