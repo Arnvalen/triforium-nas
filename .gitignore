@@ -1,0 +1,6 @@
+# FreeCAD backups
+*.FCBak
+*.FCStd1
+# Slicer output
+*.gcode
+*.gcode.3mf

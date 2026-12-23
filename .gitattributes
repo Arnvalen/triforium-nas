@@ -1,0 +1,8 @@
+*.FCStd binary
+*.stl binary
+*.3mf binary
+*.xlsx binary
+*.pdf binary
+*.jpg binary
+*.dxf -text
+*.csv -text
