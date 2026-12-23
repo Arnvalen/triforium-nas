@@ -29,6 +29,8 @@ A DIY NAS case for a Mini-ITX board and two 3.5-inch drives: two 3D-printed arch
 
 ![Exploded view](images/exploded.jpg)
 
+**[Watch the assembly video](video/Triforium_assembly_720p.mp4)** (1 min 41 s, 720p, 9 MB): 15 captioned steps, animated from the CAD model. Magnets and springs are shown in red to make them visible. Wiring is not shown.
+
 ## Build it
 
 1. Read the [build guide](Manufacturing/Build_guide_Triforium_E7.pdf): materials, tests, settings and assembly in 18 illustrated steps.

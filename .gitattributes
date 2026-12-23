@@ -6,3 +6,4 @@
 *.jpg binary
 *.dxf -text
 *.csv -text
+*.mp4 binary
