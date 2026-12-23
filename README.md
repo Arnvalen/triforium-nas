@@ -11,6 +11,7 @@ A DIY NAS case for a Mini-ITX board and two 3.5-inch drives: two 3D-printed arch
 | | |
 |---|---|
 | Size | 176 × 262 × 220 mm, without feet |
+| Volume | 10.1 L |
 | Motherboard | ASRock N100DC-ITX |
 | Drives | 2 × 3.5-inch SATA |
 | Fan | 120 × 120 × 25 mm, behind a dust filter |
