@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you share or adapt this design, please credit it as below."
+title: "Triforium: Mini-ITX NAS case"
+type: dataset
+authors:
+  - alias: Arnvalen
+version: E7
+date-released: 2026-12-23
+license: CC-BY-SA-4.0
+url: "https://github.com/Arnvalen/triforium-nas"
+repository-code: "https://github.com/Arnvalen/triforium-nas"
+abstract: "Open-source 10.1 L NAS case for a Mini-ITX motherboard and two 3.5-inch drives, made of 3D-printed PETG arches and laser-cut acrylic panels. Parametric FreeCAD model, STL, DXF, bill of materials and build guide. Untested prototype."
+keywords:
+  - NAS case
+  - Mini-ITX case
+  - DIY NAS
+  - home server
+  - homelab
+  - 3D printing
+  - laser cutting
+  - FreeCAD
+  - open-source hardware

@@ -1,8 +1,10 @@
 # Triforium: Mini-ITX NAS case
 
-A DIY NAS case for a Mini-ITX board and two 3.5-inch drives: two 3D-printed arches, clear laser-cut acrylic panels and a removable gyroid front. A triforium is the arched gallery above the nave of a church.
+Triforium is an open-source hardware project: a compact DIY NAS case for a Mini-ITX motherboard and two 3.5-inch hard drives, with a volume of 10.1 L. It combines two 3D-printed PETG arches, laser-cut clear acrylic panels and a removable front panel with an open gyroid infill. The parametric FreeCAD model, STL and DXF files, bill of materials and illustrated build guide are all included.
 
-![Front view](images/front.jpg)
+It is designed around the ASRock N100DC-ITX (Intel N100), for a small home server or homelab, and every printed part fits a 180 × 180 mm bed such as the Bambu Lab A1 mini. A triforium is the arched gallery above the nave of a church.
+
+![Triforium, a 3D-printed Mini-ITX NAS case with clear acrylic panels, front view](images/front.jpg)
 
 > **Untested prototype.** The model has only been checked on a computer. No part has been printed, cut or assembled yet. Start with the two tests on page 5 of the build guide.
 
@@ -21,13 +23,13 @@ A DIY NAS case for a Mini-ITX board and two 3.5-inch drives: two 3D-printed arch
 
 | Front panel open | Rear |
 |---|---|
-| ![Front panel open](images/front_open.jpg) | ![Rear view](images/rear.jpg) |
+| ![Triforium NAS case with its gyroid front panel removed, showing the 120 mm fan grille](images/front_open.jpg) | ![Rear of the Triforium NAS case, with the clear grille and the motherboard ports](images/rear.jpg) |
 
 - The front panel and the rear grille come off without tools.
 - The front panel is held by two tabs and two magnets, the grille by a printed flexible hook.
 - Three printed springs hold the side and top panels in place.
 
-![Exploded view](images/exploded.jpg)
+![Exploded view of the Triforium NAS case: arches, bulkhead, drives, motherboard and acrylic panels](images/exploded.jpg)
 
 **[Watch the assembly video](video/Triforium_assembly_720p.mp4)** (1 min 41 s, 720p, 9 MB): 15 captioned steps, animated from the CAD model. Magnets and springs are shown in red to make them visible. Wiring is not shown.
 
@@ -61,6 +63,22 @@ Known limits:
 - **Cables.** Not shown in the CAD model.
 
 Test results, measurements and build photos are welcome in the issues.
+
+## Questions and answers
+
+**Which motherboard fits?** The case is modelled for the ASRock N100DC-ITX. Other Mini-ITX boards have not been checked: compare the I/O window, the cooler height and the power input first.
+
+**Is there room for a power supply?** No space is planned for an internal one. The N100DC-ITX runs from an external 19 V DC adapter.
+
+**How many drives does it hold?** Two 3.5-inch SATA drives, on edge in printed cradles, resting on silicone pads.
+
+**Which 3D printer do I need?** Any printer with a bed of at least 180 × 180 mm that prints PETG. No part needs supports.
+
+**Do I need a laser cutter?** You need the ten panels cut from one 600 × 500 × 4 mm acrylic sheet. The DXF files can also be sent to a cutting service.
+
+**Can I change the dimensions?** Yes. The FreeCAD model is parametric: clearances, acrylic thickness and case height are in one spreadsheet.
+
+**Has it been built?** Not yet. It is an untested prototype, checked on a computer only.
 
 ## License
 
